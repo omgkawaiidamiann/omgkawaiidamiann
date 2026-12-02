@@ -17,7 +17,7 @@ $${\color{#349beb}\text{🌊⋆｡𖦹 °.im damian/craig🐚⋆❀˖°🫧}}$$
 <img src="https://media.tenor.com/smXomw1Rz2kAAAAi/brionne-pokemon.gif" width="80" alt="a very cutie pattotie">
 $${\color{#2148bf}\text{˙ . ꒷ 🍙 i like to draw 𖦹˙— 🐈‍⬛}}$$
 
-$${\color{#133391}\text{‧₊˚☁️⋅⋆readme by @paperflavored🪐༘)}}$$
+$${\color{#133391}\text{‧₊˚☁️⋅⋆color my tree opened! in my social links🪐༘)}}$$
 
 ## ✩°𓏲⋆🌿.random info⋆⸜ 🍵✮˚ <p align="centee"> 
 <img src="https://github.com/user-attachments/assets/37ad058a-40cd-429c-bc96-cbfd5873612f" width="80" alt="damian say ah my apologies idk">
