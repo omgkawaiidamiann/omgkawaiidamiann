@@ -2,7 +2,7 @@
 <p align="right">  <img src="https://github.com/user-attachments/assets/f6d3c4d5-872a-4b0e-b781-0d35adce57dc" width="80" alt="happy smile damian"></p>
 
 
- 
+![pokémon trainers registered:](https://komarev.com)
 </p> <p align="center">
   <img src="https://media1.tenor.com/m/Il74JgNRpskAAAAC/popplio-lana.gif" width="400" alt="cute popplio"> 
 
